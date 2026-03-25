@@ -1,2 +1,2 @@
 # Lab06_DB_Optimization
-The repository contain KTPM-Lab06 excercises
+22697421-Thình Vĩnh Phát
